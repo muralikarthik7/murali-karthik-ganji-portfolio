@@ -19,14 +19,13 @@ export default function Contact() {
         <p className="section-label">Let&apos;s Connect</p>
 
         <h2 className="mt-4 max-w-5xl text-3xl font-medium leading-tight tracking-[-0.04em] sm:text-[2.15rem] lg:text-4xl">
-            Open to software, AI/ML, data, and research opportunities.
+            Open to software, AI, robotics, design, and data opportunities.
         </h2>
 
         <p className="mt-6 max-w-4xl text-[0.98rem] leading-7 text-[var(--foreground-muted)]">
-            I&apos;m interested in opportunities where I can contribute across
-            software engineering, machine learning, data engineering, applied AI,
-            and technical research. Feel free to reach out regarding roles,
-            projects, research, or collaboration.
+            I&apos;m interested in software engineering, AI/ML, robotics software and
+            perception, UI/UX and product development, data engineering, and
+            AR/VR. Feel free to reach out about roles, projects, or research collaboration.
         </p>
         </div>
   
@@ -71,7 +70,7 @@ export default function Contact() {
                 rel="noopener noreferrer"
                 className="mt-4 block text-sm font-medium transition hover:text-[var(--accent-soft)]"
               >
-                Github ↗
+                GitHub ↗
               </a>
             </div>
   

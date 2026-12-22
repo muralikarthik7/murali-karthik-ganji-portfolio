@@ -11,7 +11,7 @@ export default function Footer() {
               </p>
   
               <p className="mt-1 font-mono text-[0.68rem] uppercase tracking-[0.1em] text-[var(--foreground-subtle)]">
-                Software · AI/ML · Data
+                Software · AI/ML · Vision · Design · Data
               </p>
             </div>
   

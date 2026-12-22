@@ -2,89 +2,6 @@ export default function Experience() {
   const researchTracks = [
     {
       number: "01",
-      title: "AI Healthcare — ERM Segmentation",
-      date: "Mar 2026 — Present",
-      subtitle: "Surgical Video · Computer Vision · Medical AI",
-      category: "Computer Vision · Medical AI",
-      description:
-        "Developing computer-vision and data-engineering workflows for retinal surgical-video analysis and semantic-segmentation research, transforming raw surgical video into structured, quality-controlled, annotation-ready, and training-ready datasets.",
-      responsibilities: [
-        {
-          title: "Video & Image Processing",
-          description:
-            "Develop Python preprocessing workflows for frame extraction, SSIM-based duplicate filtering, blur and quality checks, cropping, resizing, and image processing.",
-        },
-        {
-          title: "Segmentation Dataset Engineering",
-          description:
-            "Structure surgical cases, generate metadata and training artifacts, and prepare case-level train, validation, and test splits designed to prevent data leakage.",
-        },
-        {
-          title: "Annotation & Mask Workflows",
-          description:
-            "Support annotation and segmentation workflows involving surgical structures and instruments, mask preparation, annotation previews, phase tagging, and dataset validation.",
-        },
-        {
-          title: "ML Experimentation",
-          description:
-            "Support semantic-segmentation experimentation, augmentation, training workflows, model checkpoints, and evaluation using segmentation metrics including Dice and IoU.",
-        },
-      ],
-      technologies: [
-        "Python",
-        "OpenCV",
-        "FFmpeg",
-        "SSIM",
-        "Supervisely",
-        "Semantic Segmentation",
-        "U-Net++",
-        "Mask2Former",
-        "Dice / IoU",
-      ],
-    },
-    {
-      number: "02",
-      title: "VSI-VERIFY — Multi-View Visual Dataset Research",
-      date: "Jul 2026 — Present",
-      subtitle: "Visual Data · AI Research Engineering",
-      category: "Applied AI · Research Systems",
-      description:
-        "Contributing to the development of VSI-VERIFY Dataset v1 through structured multi-view and multi-state image collection, metadata management, quality-control procedures, and reproducible dataset preparation for AI and computer vision research.",
-      responsibilities: [
-        {
-          title: "Image Capture & Collection",
-          description:
-            "Develop reproducible image capture workflows and support standardized collection protocols for consistent visual data acquisition across different viewpoints and functional states.",
-        },
-        {
-          title: "Dataset & Metadata Engineering",
-          description:
-            "Organize structured visual datasets using standardized file structures, naming conventions, metadata schemas, and consistent records supporting traceability and reproducibility.",
-        },
-        {
-          title: "Verification & Quality Control",
-          description:
-            "Support dataset validation and quality-control procedures to identify collection inconsistencies, incomplete metadata, and data-quality issues before downstream experimentation.",
-        },
-        {
-          title: "Research Reproducibility",
-          description:
-            "Document collection protocols, technical workflows, and research artifacts while collaborating with researchers to prepare organized datasets for future AI and computer vision research.",
-        },
-      ],
-      technologies: [
-        "Python",
-        "Computer Vision",
-        "Multi-View Imaging",
-        "Dataset Engineering",
-        "Metadata",
-        "Data Validation",
-        "Quality Control",
-        "Git / GitHub",
-      ],
-    },
-    {
-      number: "03",
       title: "AI Medical Imaging & AR/VR Visualization",
       date: "Sep 2026 — Present",
       subtitle: "Medical Imaging · Deep Learning · Extended Reality",
@@ -100,17 +17,22 @@ export default function Experience() {
         {
           title: "Segmentation Evaluation",
           description:
-            "Support comparison of AI-generated anatomical segmentations with reference annotations from the Beyond the Cranial Vault (BTCV) dataset to assess segmentation quality.",
+            "Evaluate AI-generated anatomical segmentations against reference annotations from the Beyond the Cranial Vault (BTCV) dataset to assess segmentation quality.",
         },
         {
           title: "3D Medical Image Processing",
           description:
-            "Support workflows for processing segmented CT images and preparing 3D anatomical models using 3D Slicer for visualization and integration into Unity.",
+            "Perform manual anatomical segmentation and medical image processing using 3D Slicer, preparing 3D anatomical models for immersive visualization.",
         },
         {
           title: "AR/VR Visualization",
           description:
-            "Contribute to interactive anatomical visualization workflows using Unity and Meta Quest 3, including model selection, visibility controls, rotation, reset functionality, and comparison of AI-generated and reference structures.",
+            "Develop an interactive Unity environment for Meta Quest 3, supporting model selection, visibility controls, rotation, reset functionality, and side-by-side comparison of manual and AI-generated segmentations.",
+        },
+        {
+          title: "Research Documentation & Manuscript",
+          description:
+            "Contribute to research documentation, experimental validation, and manuscript preparation for a planned publication on AI-driven medical imaging and immersive AR/VR visualization.",
         },
       ],
       technologies: [
@@ -124,6 +46,95 @@ export default function Experience() {
         "AR / VR",
         "3D Visualization",
         "BTCV Dataset",
+      ],
+    },
+    {
+      number: "02",
+      title: "VSI-VERIFY — Multi-View Visual Dataset Research",
+      date: "Jul 2026 — Dec 2026",
+      subtitle: "Dataset Collection Lead · Visual Data · Robotics Perception",
+      category: "Computer Vision · Visual Inspection",
+      description:
+        "Led structured multi-view and multi-state image acquisition for VSI-VERIFY Dataset v1, capturing physical mechanisms, functional states, camera viewpoints, and lighting configurations for visual state verification.",
+      responsibilities: [
+        {
+          title: "Image Capture & Collection",
+          description:
+            "Developed reproducible image capture workflows and standardized collection protocols for consistent visual data acquisition across different viewpoints and functional states.",
+        },
+        {
+          title: "Dataset & Metadata Engineering",
+          description:
+            "Organized structured visual datasets using standardized file structures, naming conventions, metadata schemas, and consistent records supporting traceability and reproducibility.",
+        },
+        {
+          title: "Verification & Quality Control",
+          description:
+            "Conducted physical measurements, visual inspections, and ground-truth annotation; validated metadata and evidence-visibility labels to ensure dataset consistency.",
+        },
+        {
+          title: "Research Reproducibility",
+          description:
+            "Documented collection protocols, technical workflows, and research artifacts while collaborating with researchers to prepare organized datasets for future AI and computer vision research.",
+        },
+      ],
+      technologies: [
+        "Python",
+        "Computer Vision",
+        "Multi-View Imaging",
+        "Dataset Engineering",
+        "Metadata",
+        "Data Validation",
+        "Quality Control",
+        "Git / GitHub",
+      ],
+    },
+    {
+      number: "03",
+      title: "AI Healthcare — ERM Segmentation",
+      date: "Mar 2026 — Dec 2026",
+      subtitle: "Surgical Video · Computer Vision · Medical AI",
+      category: "Computer Vision · Medical AI",
+      description:
+        "Developed Python-based computer vision and data-engineering workflows for retinal surgical-video analysis, preparing quality-controlled datasets for semantic segmentation and machine learning.",
+      responsibilities: [
+        {
+          title: "Video & Image Processing",
+          description:
+            "Developed Python preprocessing workflows for frame extraction, SSIM-based duplicate filtering, blur and quality checks, cropping, resizing, and image processing.",
+        },
+        {
+          title: "Segmentation Dataset Engineering",
+          description:
+            "Structured surgical cases, generated metadata and training artifacts, and prepared case-level train, validation, and test splits designed to prevent data leakage.",
+        },
+        {
+          title: "Annotation & Mask Workflows",
+          description:
+            "Supported annotation and segmentation workflows involving surgical structures and instruments, mask preparation, annotation previews, phase tagging, and dataset validation.",
+        },
+        {
+          title: "ML Experimentation",
+          description:
+            "Supported semantic-segmentation experimentation, augmentation, training workflows, model checkpoints, and evaluation using segmentation metrics including Dice and IoU.",
+        },
+        {
+          title: "Retrieval-Augmented Generation",
+          description:
+            "Integrated a RAG workflow for grounded retrieval of relevant domain information to support retinal surgical-video analysis.",
+        },
+      ],
+      technologies: [
+        "Python",
+        "OpenCV",
+        "FFmpeg",
+        "SSIM",
+        "Supervisely",
+        "Semantic Segmentation",
+        "U-Net++",
+        "Mask2Former",
+        "Dice / IoU",
+        "RAG",
       ],
     },
   ];
@@ -186,6 +197,7 @@ export default function Experience() {
               <span>Electrical &amp; Computer Engineering</span>
               <span className="hidden sm:inline">·</span>
               <span>Tucson, Arizona</span>
+              <span>· Advisor: Dr. Eungjoo Lee</span>
             </div>
 
             <p className="mt-6 max-w-3xl text-[0.98rem] leading-7 text-[var(--foreground-muted)]">

@@ -13,7 +13,7 @@ export default function Navigation() {
           </a>
 
           {/* Navigation Links */}
-          <div className="hidden items-center gap-9 text-sm text-[var(--foreground-muted)] md:flex">
+          <div className="hidden items-center gap-5 text-sm text-[var(--foreground-muted)] lg:flex">
             <a
               href="#about"
               className="transition hover:text-[var(--foreground)]"
@@ -43,6 +43,13 @@ export default function Navigation() {
             </a>
 
             <a
+              href="#education"
+              className="transition hover:text-[var(--foreground)]"
+            >
+              Education
+            </a>
+
+            <a
               href="#contact"
               className="transition hover:text-[var(--foreground)]"
             >
@@ -59,6 +66,14 @@ export default function Navigation() {
             Résumé ↓
           </a>
 
+        </div>
+        <div className="flex items-center gap-5 overflow-x-auto pb-3 pt-1 text-xs text-[var(--foreground-muted)] lg:hidden">
+          {[
+            ["About", "#about"], ["Experience", "#experience"], ["Projects", "#projects"],
+            ["Research", "#research"], ["Education", "#education"], ["Contact", "#contact"],
+          ].map(([label, href]) => (
+            <a key={href} href={href} className="shrink-0 transition hover:text-[var(--foreground)]">{label}</a>
+          ))}
         </div>
       </div>
     </nav>

@@ -11,8 +11,8 @@ export default function Overview() {
               <span className="h-px w-8 bg-[var(--accent)]" />
 
               <span className="section-label">
-                Software Engineering / AI &amp; ML / Data Engineering /
-                Analytics
+                Software Engineering / AI &amp; ML / Computer Vision /
+                UI/UX / Data Engineering
               </span>
             </div>
 
@@ -21,19 +21,19 @@ export default function Overview() {
             </h1>
 
             <h2 className="mt-8 max-w-4xl text-2xl font-normal leading-snug tracking-[-0.025em] text-[var(--foreground-muted)] sm:text-3xl lg:text-[2.2rem]">
-              Building software, intelligent systems, and data-driven
+              Building intelligent systems, intuitive interfaces, and data-driven
               solutions.
             </h2>
 
             <p className="mt-7 max-w-3xl text-base leading-7 text-[var(--foreground-muted)] sm:text-lg">
-              Computer Science student and Undergraduate Research Assistant at
-              the University of Arizona, working across software development,
-              machine learning, computer vision, data engineering, and
-              analytics.
+              Computer Science graduate from the University of Arizona with a minor
+              in Statistics &amp; Data Science. My work spans software engineering,
+              AI, computer vision, data engineering, interactive interfaces, and
+              immersive AR/VR visualization.
             </p>
 
             <div className="mt-10 flex flex-wrap items-center gap-4">
-              <a href="#work" className="primary-button">
+              <a href="#projects" className="primary-button">
                 Explore Work
               </a>
 
@@ -70,11 +70,11 @@ export default function Overview() {
           <div className="mx-auto w-full max-w-[400px] lg:mx-0 lg:justify-self-end">
             <div className="relative aspect-[4/5] overflow-hidden border border-[var(--border-light)] bg-[var(--surface)]">
               <Image
-                src="/murali-profile.jpg"
-                alt="Murali Karthik Ganji"
+                src="/murali-profile-3.JPG"
+                alt="Murali Karthik Ganji in a suit with the University of Arizona campus and mountains in the background"
                 fill
                 priority
-                className="object-cover object-[50%_61%]"
+                className="object-cover object-[58%_50%]"
                 sizes="(max-width: 1024px) 80vw, 400px"
               />
             </div>
@@ -83,7 +83,7 @@ export default function Overview() {
               <span className="section-label">Murali Karthik Ganji</span>
 
               <span className="font-mono text-[0.7rem] uppercase tracking-[0.12em] text-[var(--foreground-subtle)]">
-                Hyderabad, IN
+                Tucson, AZ
               </span>
             </div>
           </div>
@@ -92,10 +92,10 @@ export default function Overview() {
         {/* Metadata */}
         <div className="mt-16 grid grid-cols-1 gap-8 border-t border-[var(--border)] pt-6 sm:grid-cols-3 lg:max-w-5xl">
           <div>
-            <p className="section-label">Currently</p>
+            <p className="section-label">Research</p>
 
             <p className="mt-2 text-sm leading-6 text-[var(--foreground-muted)]">
-              Undergraduate Research Assistant
+              AI &amp; Computer Vision Research
               <br />
               University of Arizona
             </p>
@@ -105,9 +105,11 @@ export default function Overview() {
             <p className="section-label">Education</p>
 
             <p className="mt-2 text-sm leading-6 text-[var(--foreground-muted)]">
-              B.S. Computer Science
+              B.A. in Computer Science
               <br />
-              December 2026
+              Minor in Statistics &amp; Data Science
+              <br />
+              December 2026 · GPA 3.20/4.00
             </p>
           </div>
 

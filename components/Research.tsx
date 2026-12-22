@@ -3,112 +3,118 @@ export default function Research() {
   const researchProjects = [
     {
       number: "01",
-      category: "Computer Vision",
-      field: "Medical AI",
-      date: "Mar 2026 — Present",
-      label: "Retinal Surgical Video Research",
-      title: "Retinal Surgical Video Segmentation",
+      category: "Medical Imaging & AR/VR",
+      field: "AI Healthcare · Extended Reality",
+      date: "Sep 2026 — Present",
+      label: "AI-Driven Medical Imaging Research",
+      title: "AI Medical Imaging & AR/VR Visualization",
       description:
-        "Developing computer-vision and data-engineering workflows for retinal surgical-video analysis and semantic-segmentation research. The pipeline transforms raw surgical video into structured, quality-controlled, annotation-ready, and training-ready datasets for machine-learning experimentation.",
+        "Collaborating on an interdisciplinary research project integrating AI-based CT image segmentation with immersive AR/VR visualization for medical imaging applications. The research explores anatomical segmentation, 3D medical image processing, and interactive visualization workflows using Unity and Meta Quest 3.",
       contributions: [
         {
-          title: "Video & Image Processing",
+          title: "AI-Based CT Segmentation",
           description:
-            "Developed Python-based preprocessing workflows for video frame extraction, SSIM-based duplicate filtering, blur and quality checks, image processing, cropping, and resizing.",
+            "Explore pretrained deep learning models for anatomical segmentation of CT scans, focusing on organs including the liver, spleen, and kidneys.",
         },
         {
-          title: "Dataset Engineering",
+          title: "Segmentation Evaluation",
           description:
-            "Organized surgical cases into structured datasets, generated metadata and training artifacts, and supported reproducible case-level train, validation, and test splits designed to prevent data leakage.",
+            "Evaluate AI-generated anatomical segmentations against reference annotations from the Beyond the Cranial Vault (BTCV) dataset to assess segmentation quality.",
         },
         {
-          title: "Annotation & Mask Workflows",
+          title: "3D Medical Image Processing",
           description:
-            "Supported Supervisely-based annotation workflows for surgical structures and instruments, including mask preparation, annotation previews, phase tagging, and segmentation-data validation.",
+            "Perform manual anatomical segmentation and medical image processing using 3D Slicer, preparing 3D anatomical models for immersive visualization.",
         },
         {
-          title: "ML Experimentation & Evaluation",
+          title: "Interactive AR/VR Visualization",
           description:
-            "Supporting semantic-segmentation experimentation, augmentation and training workflows, checkpointed model development, and evaluation using segmentation metrics such as Dice and IoU.",
+            "Develop an interactive Unity environment for Meta Quest 3, supporting model selection, visibility controls, rotation, reset functionality, and side-by-side comparison of manual and AI-generated segmentations.",
+        },
+        {
+          title: "Research Documentation & Manuscript",
+          description:
+            "Contribute to research documentation, experimental validation, and manuscript preparation for a planned publication on AI-driven medical imaging and immersive AR/VR visualization.",
         },
       ],
       pipeline: [
-        "Video",
-        "Frames",
-        "Quality Control",
-        "Annotation",
-        "Dataset",
-        "Training",
+        "CT Imaging",
+        "AI Segmentation",
         "Evaluation",
+        "3D Processing",
+        "Unity",
+        "AR/VR",
+        "Visualization",
       ],
       technicalAreas: [
         {
-          title: "Data Pipeline",
-          items: ["Python · FFmpeg", "OpenCV · SSIM", "Supervisely"],
-        },
-        {
-          title: "Computer Vision",
+          title: "Medical AI",
           items: [
-            "Semantic Segmentation",
-            "Image Processing",
-            "Mask Preparation",
+            "CT Image Segmentation",
+            "Deep Learning",
+            "BTCV Dataset",
           ],
         },
         {
-          title: "ML Engineering",
+          title: "3D Medical Imaging",
           items: [
-            "U-Net++ · TernausNet",
-            "Mask2Former",
-            "Dice · IoU",
+            "3D Slicer",
+            "Anatomical Models",
+            "3D Visualization",
+          ],
+        },
+        {
+          title: "Extended Reality",
+          items: [
+            "Unity",
+            "Meta Quest 3",
+            "AR/VR Interaction",
           ],
         },
       ],
       technologies: [
         "Python",
-        "OpenCV",
-        "FFmpeg",
-        "SSIM",
-        "Supervisely",
-        "Semantic Segmentation",
         "Medical Imaging",
-        "Dataset Engineering",
-        "Case-Level Splitting",
-        "Data Validation",
-        "Augmentation",
-        "Reproducibility",
-        "Git / GitHub",
+        "CT Segmentation",
+        "Deep Learning",
+        "BTCV Dataset",
+        "3D Slicer",
+        "Unity",
+        "Meta Quest 3",
+        "Augmented Reality",
+        "Virtual Reality",
+        "3D Visualization",
       ],
     },
-
     {
       number: "02",
       category: "Research Engineering",
-      field: "Visual Data & Applied AI",
-      date: "Jul 2026 — Present",
-      label: "VSI-VERIFY Dataset v1",
+      field: "Visual Data · Robotic Perception",
+      date: "Jul 2026 — Dec 2026",
+      label: "VSI-VERIFY Dataset v1 · Dataset Collection Lead",
       title: "VSI-VERIFY — Multi-View Visual Dataset Research",
       description:
-        "Contributing to the development of VSI-VERIFY Dataset v1 through structured multi-view and multi-state image collection, metadata management, and quality-control procedures. The research focuses on developing reproducible visual data acquisition and organization workflows to support future AI and computer vision research.",
+        "Led structured multi-view and multi-state image acquisition for VSI-VERIFY Dataset v1, capturing physical mechanisms, functional states, camera viewpoints, and lighting configurations for visual state verification and robotic perception research.",
       contributions: [
         {
           title: "Image Capture & Collection",
           description:
-            "Develop reproducible image capture workflows and support standardized collection protocols for consistent visual data acquisition across different viewpoints, physical instances, and functional states.",
+            "Developed reproducible image capture workflows and standardized collection protocols for consistent visual data acquisition across different viewpoints, physical instances, and functional states.",
         },
         {
           title: "Dataset & Metadata Engineering",
           description:
-            "Organize structured visual datasets using standardized file structures, naming conventions, metadata schemas, and consistent records supporting traceability and reproducibility.",
+            "Organized structured visual datasets using standardized file structures, naming conventions, metadata schemas, and consistent records supporting traceability and reproducibility.",
         },
         {
           title: "Verification & Quality Control",
           description:
-            "Support dataset validation and quality-control procedures to identify collection inconsistencies, incomplete metadata, image-quality issues, and ambiguous visual evidence before downstream experimentation.",
+            "Conducted physical measurements, visual inspections, ground-truth annotation, and evidence-visibility validation to support experimental verification.",
         },
         {
           title: "Research Documentation & Handoff",
           description:
-            "Document collection protocols, technical workflows, and research artifacts while collaborating with researchers to prepare organized, high-quality datasets for future AI and computer vision research.",
+            "Documented collection protocols, technical workflows, and research artifacts while collaborating with researchers to prepare organized, high-quality datasets for future AI and computer vision research.",
         },
       ],
       pipeline: [
@@ -162,84 +168,89 @@ export default function Research() {
 
     {
       number: "03",
-      category: "Medical Imaging & AR/VR",
-      field: "AI Healthcare · Extended Reality",
-      date: "Sep 2026 — Present",
-      label: "AI-Driven Medical Imaging Research",
-      title: "AI Medical Imaging & AR/VR Visualization",
+      category: "Computer Vision",
+      field: "Medical AI",
+      date: "Mar 2026 — Dec 2026",
+      label: "Retinal Surgical Video Research",
+      title: "Retinal Surgical Video Segmentation",
       description:
-        "Collaborating on an interdisciplinary research project integrating AI-based CT image segmentation with immersive AR/VR visualization for medical imaging applications. The research explores anatomical segmentation, 3D medical image processing, and interactive visualization workflows using Unity and Meta Quest 3.",
+        "Developed Python-based computer vision and data-engineering workflows for retinal surgical-video analysis, preparing quality-controlled datasets for semantic segmentation and machine learning.",
       contributions: [
         {
-          title: "AI-Based CT Segmentation",
+          title: "Video & Image Processing",
           description:
-            "Explore pretrained deep learning models for anatomical segmentation of CT scans, focusing on organs including the liver, spleen, and kidneys.",
+            "Developed Python-based preprocessing workflows for video frame extraction, SSIM-based duplicate filtering, blur and quality checks, image processing, cropping, and resizing.",
         },
         {
-          title: "Segmentation Evaluation",
+          title: "Dataset Engineering",
           description:
-            "Support the comparison of AI-generated anatomical segmentations with reference annotations from the Beyond the Cranial Vault (BTCV) dataset to assess segmentation quality.",
+            "Organized surgical cases into structured datasets, generated metadata and training artifacts, and supported reproducible case-level train, validation, and test splits designed to prevent data leakage.",
         },
         {
-          title: "3D Medical Image Processing",
+          title: "Annotation & Mask Workflows",
           description:
-            "Explore workflows for processing segmented CT images and preparing 3D anatomical models using 3D Slicer for visualization and integration into Unity.",
+            "Supported Supervisely-based annotation workflows for surgical structures and instruments, including mask preparation, annotation previews, phase tagging, and segmentation-data validation.",
         },
         {
-          title: "Interactive AR/VR Visualization",
+          title: "ML Experimentation & Evaluation",
           description:
-            "Contribute to the development of interactive anatomical visualization workflows using Unity and Meta Quest 3, including model selection, visibility controls, rotation, reset functionality, and comparison of AI-generated and reference anatomical structures.",
+            "Supported semantic-segmentation experimentation, augmentation and training workflows, checkpointed model development, and evaluation using segmentation metrics such as Dice and IoU.",
+        },
+        {
+          title: "Retrieval-Augmented Generation",
+          description:
+            "Integrated a RAG workflow for grounded retrieval of relevant domain information to support retinal surgical-video analysis.",
         },
       ],
       pipeline: [
-        "CT Imaging",
-        "AI Segmentation",
+        "Video",
+        "Frames",
+        "Quality Control",
+        "Annotation",
+        "Dataset",
+        "Training",
         "Evaluation",
-        "3D Processing",
-        "Unity",
-        "AR/VR",
-        "Visualization",
       ],
       technicalAreas: [
         {
-          title: "Medical AI",
+          title: "Data Pipeline",
+          items: ["Python · FFmpeg", "OpenCV · SSIM", "Supervisely"],
+        },
+        {
+          title: "Computer Vision",
           items: [
-            "CT Image Segmentation",
-            "Deep Learning",
-            "BTCV Dataset",
+            "Semantic Segmentation",
+            "Image Processing",
+            "Mask Preparation",
           ],
         },
         {
-          title: "3D Medical Imaging",
+          title: "ML Engineering",
           items: [
-            "3D Slicer",
-            "Anatomical Models",
-            "3D Visualization",
-          ],
-        },
-        {
-          title: "Extended Reality",
-          items: [
-            "Unity",
-            "Meta Quest 3",
-            "AR/VR Interaction",
+            "U-Net++ · TernausNet",
+            "Mask2Former",
+            "Dice · IoU",
           ],
         },
       ],
       technologies: [
         "Python",
+        "OpenCV",
+        "FFmpeg",
+        "SSIM",
+        "Supervisely",
+        "Semantic Segmentation",
         "Medical Imaging",
-        "CT Segmentation",
-        "Deep Learning",
-        "BTCV Dataset",
-        "3D Slicer",
-        "Unity",
-        "Meta Quest 3",
-        "Augmented Reality",
-        "Virtual Reality",
-        "3D Visualization",
+        "Dataset Engineering",
+        "Case-Level Splitting",
+        "Data Validation",
+        "Augmentation",
+        "Reproducibility",
+        "RAG",
+        "Git / GitHub",
       ],
     },
+
   ];
 
   return (
