@@ -105,7 +105,7 @@ export default function Overview() {
             <p className="section-label">Education</p>
 
             <p className="mt-2 text-sm leading-6 text-[var(--foreground-muted)]">
-              B.A. in Computer Science
+              Bachelors in Computer Science
               <br />
               Minor in Statistics &amp; Data Science
               <br />
