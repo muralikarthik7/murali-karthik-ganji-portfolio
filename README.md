@@ -12,7 +12,7 @@ Replace the matching eight existing React/Next.js components with these files. K
 
 ## Photos
 
-- Homepage portrait: public/murali-profile-3.webp (formal outdoor campus portrait).
-- Education section: public/murali-profile-2.webp (College of Science graduation portrait).
-- Keep public/murali-profile.webp if desired; the casual portrait is not displayed in this version.
+- Homepage portrait: public/murali-profile-3.JPG (formal outdoor campus portrait).
+- Education section: public/murali-profile-2.JPG (College of Science graduation portrait).
+- About section: public/murali-profile.JPG (original casual evening portrait), displayed in a smaller frame alongside the biography.
 - The photos are referenced from your existing public folder, not included in this ZIP. Verify the file names correspond to the intended photos.

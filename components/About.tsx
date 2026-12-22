@@ -104,7 +104,7 @@ export default function About() {
         </h2>
       </div>
 
-      <div className="mt-8 grid gap-8 lg:grid-cols-2 lg:gap-12">
+      <div className="mt-8 grid items-start gap-8 lg:grid-cols-[1fr_1fr_0.65fr] lg:gap-10">
         <div className="space-y-4 text-[0.98rem] leading-7 text-[var(--foreground-muted)]">
           <p>
             I&apos;m a Computer Science graduate from the University of Arizona
@@ -138,6 +138,19 @@ export default function About() {
             and intelligent systems.
           </p>
         </div>
+        {/* ORIGINAL PORTRAIT */}
+
+        <figure className="mx-auto w-full max-w-[240px] overflow-hidden border border-[var(--border-light)] lg:mx-0 lg:justify-self-end">
+          <div className="relative aspect-[4/5] bg-[var(--surface)]">
+            <Image
+              src="/murali-profile.JPG"
+              alt="Murali Karthik Ganji in a casual evening portrait"
+              fill
+              className="object-cover object-[50%_82%]"
+              sizes="(max-width: 1024px) 240px, 20vw"
+            />
+          </div>
+        </figure>
       </div>
 
       {/* AREAS OF EXPERTISE */}
