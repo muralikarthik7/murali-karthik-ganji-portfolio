@@ -143,7 +143,7 @@ export default function About() {
         <figure className="mx-auto w-full max-w-[240px] overflow-hidden border border-[var(--border-light)] lg:mx-0 lg:justify-self-end">
           <div className="relative aspect-[4/5] bg-[var(--surface)]">
             <Image
-              src="/murali-profile.JPG"
+              src="/murali-profile.jpg"
               alt="Murali Karthik Ganji in a casual evening portrait"
               fill
               className="object-cover object-[50%_82%]"
